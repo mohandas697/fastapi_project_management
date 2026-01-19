@@ -6,8 +6,7 @@ A complete FastAPI backend with user authentication, role-based authorization, C
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
-cd fastapi-project
+git clone https://github.com/mohandas697/fastapi_project_management.git
 ```
 
 ### 2. Create Virtual Environment
